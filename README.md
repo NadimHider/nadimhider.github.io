@@ -1,19 +1,26 @@
-# Md. Nadim Hider | Portfolio & Technical Systems
+# Md. Nadim Hider | Business Intelligence & Healthcare Operations
 
 > **Senior Business Intelligence Analyst**  
-> Operational Data Architecture : Ambient AI Operations : Global Cross-Border Workflows (U.S., Bangladesh, India)  
+> Business Analytics : Operational Controls : Cross-Border Healthcare Delivery (U.S., Bangladesh, India)  
 > Live Website: [nadimhider.github.io](https://nadimhider.github.io)
 
 ---
 
 ## Overview
-This repository hosts the personal website and portfolio for **Md. Nadim Hider**.
-Built with a clean, responsive layout, light/dark theme support, and verified 1-page vector resume PDF.
+This repository hosts the personal website and verified 1-page vector CV for **Md. Nadim Hider**.
+Built with a sharp-edged layout, light/dark theme support, local subsetted typography (`SF Pro`, `SF Mono`, and `Departure Mono`), interactive architectural SVG diagrams, and zero external build dependencies.
 
-## Core Focus Areas
-- **Ambient AI Operations & Telemetry:** Tracking delivery telemetry, model performance adoption, and scribe velocity for ambient clinical documentation at Commure.
-- **Global Cross-Border Collaboration:** Partnering daily with U.S. leadership, product teams, and cross-cultural operational delivery hubs across the U.S., Bangladesh, and India.
-- **Internal Platforms & Data Migration:** Consolidating legacy schemas, automating ETL pipelines, and building internal applications with Python, SQL, and Retool.
+## Focus Areas
+- **Workforce & Coverage Analytics:** Capacity planning, shift matching, live global rosters, and standardized operational reporting across 900+ personnel.
+- **Service Reliability & Incident Governance:** Unified incident workspaces, centralized Slack alerting, outage timeline accuracy, and searchable postmortem archives keeping U.S. hospital disruptions below 2%.
+- **Data Integration, Financial Controls & AI Quality:** Post-merger schema consolidation, governed REST APIs, audit trails, payroll cycle locks and access controls, and HIPAA-compliant clinical AI quality workflows.
+
+## Local Preview
+Run from the repository root:
+```bash
+python -m http.server 8000
+```
+Then open `http://localhost:8000`.
 
 ## Contact
 - **Email:** [nadim.hider@outlook.com](mailto:nadim.hider@outlook.com)
